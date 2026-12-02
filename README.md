@@ -134,9 +134,10 @@ Natsuki Music Companion expands the Just Natsuki experience by integrating the m
   -------------------------------------------------
   Credits! / Creditos!
   - XCleo: Thumbnail Art/ Arte De Portada
--  ByLean: Beta Art / Arte beta
+  - ByLean: Beta Art / Arte beta
   - Galeto: Betatester
   - Pencil!Sans: Autor del submod / Main Developer
+
 Cooming Soon...!
 
 Pronto...!
