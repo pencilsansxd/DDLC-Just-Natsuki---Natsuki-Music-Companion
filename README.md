@@ -131,3 +131,8 @@ Natsuki Music Companion expands the Just Natsuki experience by integrating the m
 - Communicates through an independent bridge.
 - Stores playback information in a local JSON file.
 - Designed to run in the background while you play.
+
+  -------------------------------------------------
+
+  postdata: solo soy un pequeño desarrollador principiante indie, cualquier propuesta o sugerencia es recibida :P 
+  postdata: i´m just a beginner developer indie, any proposal or suggestion is received :P
