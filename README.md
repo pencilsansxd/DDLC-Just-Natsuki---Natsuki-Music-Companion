@@ -132,6 +132,10 @@ Natsuki Music Companion expands the Just Natsuki experience by integrating the m
 - Stores playback information in a local JSON file.
 - Designed to run in the background while you play.
   -------------------------------------------------
+  Credits! / Creditos!
+  - XCleo: Thumbnail Art/ Arte De Portada
+  - Galeto: Betatester
+  - Pencil!Sans: Autor del submod / Main Developer
 Cooming Soon...!
 
 Pronto...!
