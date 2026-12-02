@@ -2,6 +2,8 @@
 
 A music-aware companion submod for Just Natsuki.  Natsuki Music Companion is an independent fan-made submod designed to connect Just Natsuki with the music playing on the user's computer.
 
+Un submod complementario para «Just Natsuki» que reconoce la música. «Natsuki Music Companion» es un submod independiente, creado por fans, diseñado para conectar «Just Natsuki» con la música que suena en el ordenador del usuario.
+
 # 🇪🇸 Español
 
 **Natsuki Music Companion** es un SubMod para **Just Natsuki** que integra la reproducción de música de Windows con la experiencia dentro del juego.
