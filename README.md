@@ -133,6 +133,7 @@ Natsuki Music Companion expands the Just Natsuki experience by integrating the m
 - Designed to run in the background while you play.
   -------------------------------------------------
 Cooming Soon...!
+
 Pronto...!
 
   postdata: solo soy un pequeño desarrollador principiante indie, cualquier propuesta o sugerencia es recibida :P 
