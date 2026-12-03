@@ -140,9 +140,5 @@ Natsuki Music Companion expands the Just Natsuki experience by integrating the m
   - Galeto: Betatester
   - Pencil!Sans: Autor del submod / Main Developer
 
-Cooming Soon...!
-
-Pronto...!
-
   postdata: solo soy un pequeño desarrollador principiante indie, cualquier propuesta o sugerencia es recibida :P 
   postdata: i´m just a beginner developer indie, any proposal or suggestion is received :P
