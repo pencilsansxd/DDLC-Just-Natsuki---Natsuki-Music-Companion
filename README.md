@@ -1,5 +1,7 @@
 # DDLC-Just-Natsuki---Natsuki-Music-Companion
 
+<img width="1600" height="885" alt="NatsukiMusicCompanion" src="https://github.com/user-attachments/assets/fba363d3-e711-442e-84d4-d08f76302f39" />
+
 A music-aware companion submod for Just Natsuki.  Natsuki Music Companion is an independent fan-made submod designed to connect Just Natsuki with the music playing on the user's computer.
 
 Un submod complementario para «Just Natsuki» que reconoce la música. «Natsuki Music Companion» es un submod independiente, creado por fans, diseñado para conectar «Just Natsuki» con la música que suena en el ordenador del usuario.
