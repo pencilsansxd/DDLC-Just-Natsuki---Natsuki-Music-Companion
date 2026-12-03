@@ -141,4 +141,5 @@ Natsuki Music Companion expands the Just Natsuki experience by integrating the m
   - Pencil!Sans: Autor del submod / Main Developer
 
   postdata: solo soy un pequeño desarrollador principiante indie, cualquier propuesta o sugerencia es recibida :P 
+
   postdata: i´m just a beginner developer indie, any proposal or suggestion is received :P
